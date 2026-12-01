@@ -8,6 +8,7 @@ jobs:
   verifier:
     runs-on: ubuntu-latest
     strategy:
+      fail-fast: false
       matrix:
         app: [notes-frontend, notes-backend]
     defaults:
