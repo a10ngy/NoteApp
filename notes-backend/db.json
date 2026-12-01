@@ -1,0 +1,54 @@
+{
+  "notes": [
+    {
+      "id": 1,
+      "content": "HTML is easy",
+      "important": true,
+      "category": "Travail"
+    },
+    {
+      "id": 2,
+      "content": "Browser can execute only JavaScript",
+      "important": true,
+      "category": "Travail"
+    },
+    {
+      "id": 1791214211999,
+      "content": "React est un framework tres puissant",
+      "important": false,
+      "category": "Travail"
+    },
+    {
+      "id": 1792418097245,
+      "content": "bonjour Yvan",
+      "important": false,
+      "category": "Travail"
+    },
+    {
+      "id": 1792507496602,
+      "content": "jour",
+      "important": false,
+      "category": "Travail",
+      "completed": false
+    },
+    {
+      "id": 1794273520048,
+      "content": "voir",
+      "important": false,
+      "category": "all",
+      "completed": false
+    },
+    {
+      "id": 1794273647885,
+      "content": "voyons",
+      "important": false,
+      "category": "all"
+    },
+    {
+      "id": 1794275661045,
+      "content": "tjrs",
+      "important": false,
+      "category": "all"
+    }
+  ]
+}
